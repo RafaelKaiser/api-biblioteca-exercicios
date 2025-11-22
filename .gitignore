@@ -1,0 +1,8 @@
+# Dependências
+node_modules/
+
+# Banco de dados local
+db/dev.sqlite3
+
+# Variáveis de ambiente (IMPORTANTE!)
+.env
